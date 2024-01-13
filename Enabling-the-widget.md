@@ -20,9 +20,7 @@
    ```
 
    ```json 
-     
      "Replace both instances of '@you:matrix.server.name' with your own matrix account name"
-   
    ```
 
     If you do not yet have a `m.widgets` event, simply create it with that content.
