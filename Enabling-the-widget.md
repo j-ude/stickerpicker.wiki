@@ -17,8 +17,8 @@
            "id": "stickerpicker"
        }
    } 
-
-json {# Replace both instances of "@you:matrix.server.name" with your own matrix account name}
+```
+```json {# Replace both instances of "@you:matrix.server.name" with your own matrix account name}
 
    ```
 
