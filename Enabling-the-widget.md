@@ -1,5 +1,5 @@
 1. Using `/devtools` -> Other -> Explore account data in Element Web, edit the `m.widgets` account
-   data event to have the following content, (replacing both instances of "@you:matrix.server.name" with your matrix user id):
+   data event to have the following content (replacing both instances of "@you:matrix.server.name" with your own matrix account name):
 
    ```json
    {
