@@ -10,7 +10,7 @@
        "stickerpicker": {
            "content": {
                "type": "m.stickerpicker",
-               "url": "https://your.sticker.picker.url/?theme=$theme",
+               "url": "https://j-ude.github.io/stickerpicker/web/?theme=$theme",
                "name": "Stickerpicker",
                "creatorUserId": "@you:matrix.server.name",
                "data": {}
