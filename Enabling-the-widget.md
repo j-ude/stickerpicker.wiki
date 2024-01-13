@@ -8,7 +8,7 @@
                "type": "m.stickerpicker",
                "url": "https://j-ude.github.io/stickerpicker/web/?theme=$theme",
                "name": "Stickerpicker",
-               "creatorUserId": "@you:matrix.server.name",
+               "creatorUserId": "@you:matrix.server.name", #replace
                "data": {}
            },
            "sender": "@you:matrix.server.name",
