@@ -2,7 +2,6 @@
    data event to have the following content:
 
    ```json
-#rtrtrt
    {
        "stickerpicker": {
            "content": {
@@ -17,8 +16,7 @@
            "type": "m.widget",
            "id": "stickerpicker"
        }
-   } 
-# Replace both instances of "@you:matrix.server.name" with your own matrix account name ```
+   } # Replace both instances of "@you:matrix.server.name" with your own matrix account name
 
    ```
 
