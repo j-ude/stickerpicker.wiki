@@ -1,5 +1,4 @@
-1. Using `/devtools` -> Other -> Explore account data in Element Web (**not**
-   "room account data", must be the global one), edit the `m.widgets` account
+1. Using `/devtools` -> Other -> Explore account data in Element Web, edit the `m.widgets` account
    data event to have the following content, (replacing both instances of "@you:matrix.server.name" with your matrix user id):
 
    ```json
