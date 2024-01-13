@@ -16,7 +16,8 @@
            "type": "m.widget",
            "id": "stickerpicker"
        }
-   } # Replace both instances of "@you:matrix.server.name" with your own matrix account name
+   } 
+# Replace both instances of "@you:matrix.server.name" with your own matrix account name ```
 
    ```
 
