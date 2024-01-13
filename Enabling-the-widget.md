@@ -1,7 +1,7 @@
 1. Using `/devtools` -> Other -> Explore account data in Element Web, edit the `m.widgets` account
    data event to have the following content:
 
-   ```json
+   ```
    {
        "stickerpicker": {
            "content": {
