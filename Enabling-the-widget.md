@@ -1,6 +1,10 @@
 1. Using `/devtools` -> Other -> Explore account data in Element Web, edit the `m.widgets` account
    data event to have the following content:
 
+   ```json 
+     "Replace both instances of '@you:matrix.server.name' with your own matrix account name"
+   ```
+
    ```json
    {
        "stickerpicker": {
@@ -17,10 +21,6 @@
            "id": "stickerpicker"
        }
    } 
-   ```
-
-   ```json 
-     "Replace both instances of '@you:matrix.server.name' with your own matrix account name"
    ```
 
     If you do not yet have a `m.widgets` event, simply create one with 'Send custom account data event':
