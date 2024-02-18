@@ -23,8 +23,10 @@
      "Replace both instances of '@you:matrix.server.name' with your own matrix account name"
    ```
 
-    If you do not yet have a `m.widgets` event, simply create it with that content.
-    You can also [use the client-server API directly][1] instead of using Element Web.
+    If you do not yet have a `m.widgets` event, simply create one with 'Send custom account data event':
+![image](https://github.com/j-ude/stickerpicker/assets/156148753/1e9ca76a-f23d-414b-b08b-1a1ae3a20439)
+
+    
 
     The `theme=$theme` query parameter will make the widget conform to Element's
     theme automatically. You can also use `light`, `dark` or `black` instead of
