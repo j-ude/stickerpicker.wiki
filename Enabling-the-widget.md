@@ -2,7 +2,7 @@
    data event to have the following content:
 
    ```json 
-     "Replace both instances of '@you:matrix.server.name' with your own matrix account name"
+     Replace both instances of '@you:matrix.server.name' with your own matrix account name
    ```
 
    ```json
